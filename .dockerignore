@@ -1,0 +1,11 @@
+.git
+.gitignore
+*.md
+Dockerfile*
+docker-compose*
+.dockerignore
+.env
+.env.*
+*.exe
+todo-server
+todo-cli
